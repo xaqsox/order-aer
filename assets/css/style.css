@@ -1,0 +1,79 @@
+/* assets/css/style.css */
+
+/* Base styling */
+body {
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Menjamin body setinggi layar */
+}
+
+/* Judul Halaman */
+.container-title {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Card Custom */
+.card-custom {
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, 0.075);
+    transition: transform 0.2s ease-in-out;
+}
+.card-custom:hover {
+    transform: translateY(-5px);
+}
+
+/* Tabel */
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+/* Tombol */
+.btn-rounded {
+    border-radius: 50px;
+}
+
+/* Sidebar Fixed */
+.d-flex.flex-column.flex-shrink-0.p-3.text-white.bg-dark {
+    position: fixed;
+    top: 56px; /* Tinggi navbar */
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    overflow-y: auto;
+    width: 280px;
+}
+
+/* Navbar Link */
+.navbar-dark .navbar-nav .nav-link {
+    color: white !important;
+}
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #fff !important;
+    background-color: #0d6efd;
+}
+
+/* Active Menu */
+.sidebar a.nav-link.active {
+    color: white !important;
+    background-color: #0d6efd !important;
+}
+
+/* Konten Utama Mengisi Ruang */
+.container-fluid {
+    flex: 1;
+    padding-top: 20px;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+}
+
+.card-custom {
+    transition: transform 0.2s ease-in-out;
+}
+.card-custom:hover {
+    transform: translateY(-5px);
+}
